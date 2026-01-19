@@ -95,3 +95,86 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
+
+src/
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   ├── fonts/
+│   └── lottie/
+│
+├── components/          # Reusable UI components (dumb components)
+│   ├── Button/
+│   │   ├── Button.tsx
+│   │   └── styles.ts
+│   ├── Input/
+│   └── Loader/
+│
+├── screens/             # Screen-level components
+│   ├── Auth/
+│   │   ├── LoginScreen.tsx
+│   │   ├── RegisterScreen.tsx
+│   │   └── OtpScreen.tsx
+│   ├── Home/
+│   │   └── HomeScreen.tsx
+│   ├── Profile/
+│   └── Booking/
+│
+├── navigation/          # All navigation logic
+│   ├── AppNavigator.tsx
+│   ├── AuthNavigator.tsx
+│   └── RootNavigator.tsx
+│        ├── AuthNavigator
+│        │    ├── Login
+│        │    └── Register
+│        └── AppNavigator
+│            ├── Home
+│            ├── Booking
+│            └── Profile
+│
+├── services/            # API calls & external services
+│   ├── api.ts           # Axios instance
+│   ├── auth.service.ts
+│   ├── booking.service.ts
+│
+├── store/               # Global state management
+│   ├── index.ts
+│   ├── auth/
+│   │   ├── authSlice.ts
+│   │   └── authSelectors.ts
+│   └── booking/
+│
+├── hooks/               # Custom hooks
+│   ├── useAuth.ts
+│   ├── useDebounce.ts
+│   └── useTheme.ts
+│
+├── utils/               # Helper functions
+│   ├── validators.ts
+│   ├── formatDate.ts
+│   └── constants.ts
+│
+├── theme/               # Styling system
+│   ├── colors.ts
+│   ├── typography.ts
+│   ├── spacing.ts
+│   └── index.ts
+│
+├── config/              # App configuration
+│   ├── env.ts
+│   ├── routes.ts
+│   └── permissions.ts
+│
+├── types/               # TypeScript types
+│   ├── navigation.ts
+│   ├── models.ts
+│   └── api.ts
+│
+├── i18n/                # Localization (optional)
+│   ├── en.json
+│   └── hi.json
+│
+├── App.tsx
+└── index.ts
