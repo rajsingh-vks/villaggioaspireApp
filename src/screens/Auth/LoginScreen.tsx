@@ -82,7 +82,8 @@ export default function LoginScreen({ navigation }: LoginScreenProps) {
       );
 
       // 🚀 Redirect to Home
-      navigation.replace('Home');
+      // navigation.replace('Home');
+      navigation.replace('App');
     } catch {
       setError('OTP verification failed');
     } finally {
