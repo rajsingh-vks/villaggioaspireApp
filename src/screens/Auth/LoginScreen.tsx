@@ -20,7 +20,8 @@ interface LoginScreenProps {
   };
 }
 
-const API_BASE_URL = 'http://localhost:3000'; 
+// ...existing code...
+const API_BASE_URL = Platform.OS === 'android' ? 'http://10.0.2.2:3000' : 'http://localhost:3000';
 
 export default function LoginScreen({ navigation }: LoginScreenProps) {
   const [step, setStep] = useState<'mobile' | 'otp'>('mobile');
